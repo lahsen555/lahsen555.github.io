@@ -5,10 +5,10 @@ const posts = [
     url: "posts/welcome.html",
   },
   {
-    title: "Learning in public",
+    title: "The ground water flow equation",
     description:
-      "A few thoughts on documenting projects and sharing what I learn.",
-    url: "posts/learning.html",
+      "Deriving the ground water flow equation from first principles",
+    url: "posts/groundwaterflow.html",
   },
 ];
 const root = document.getElementById("posts");

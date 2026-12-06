@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Learning in public</title>
+
+    <link rel="stylesheet" href="../style.css" />
+
+    <!-- LaTeX support -->
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          tags: 'ams'
+        }
+      };
+    </script>
+
+    <script defer
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+    </script>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <main class="article">
+        <a class="back" href="../index.html">← All posts</a>
+
+        <h1>The groundwater flow equation</h1>
+
+        <p>
+          a placeholder for a prargraph here.
+        </p>
+
+        <h2>Darcy's law</h2>
+
+        <p>
+          Let $h(x,t)$ denote the hydraulic head at position
+          $x$ and time $t$. According to Darcy's law, the
+          groundwater flux is given by:
+        </p>
+
+        \begin{equation}
+          q = -K \frac{\partial h}{\partial x}
+        \end{equation}
+
+        <p>
+          Combining Darcy's law with the conservation of mass,
+          we obtain the groundwater flow equation:
+        </p>
+
+        \begin{equation}
+          S \frac{\partial h}{\partial t}
+          =
+          T \frac{\partial^2 h}{\partial x^2}
+        \end{equation}
+
+      </main>
+    </div>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
